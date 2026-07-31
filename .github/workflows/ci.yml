@@ -68,7 +68,7 @@ jobs:
     steps:
     - uses: actions/checkout@v4
 
-    - uses: taiki-e/install-action@v2
+    - uses: taiki-e/install-action@v2.85.3
       if: matrix.platform.target == 'wasm32-unknown-unknown'
       with:
         tool: wasm-bindgen-cli
